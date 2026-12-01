@@ -9,14 +9,14 @@ Premiere Pro için iki panel. Bu depoda kaynak kod yok, yalnızca imzalı kurulu
 
 ## İndir
 
-**[Qrame_0.1.3_Cont_0.2.2.dmg](https://github.com/menestopal/Qrame-releases/releases/download/qrame-0.1.3-cont-0.2.2/Qrame_0.1.3_Cont_0.2.2.dmg)** — Qrame 0.1.3 ve Qrame Cont 0.2.2, altyazı şablonlarıyla birlikte.
+**[Qrame_0.1.4_Cont_0.2.3.dmg](https://github.com/menestopal/Qrame-releases/releases/download/qrame-0.1.4-cont-0.2.3/Qrame_0.1.4_Cont_0.2.3.dmg)** — Qrame 0.1.4 ve Qrame Cont 0.2.3, altyazı şablonlarıyla birlikte.
 
 Her zaman en son sürüme giden bağlantı: https://github.com/menestopal/Qrame-releases/releases/latest
 
 Önceki sürümler: [Sürümler](https://github.com/menestopal/Qrame-releases/releases). Sürüm sayfasında yalnızca `.dmg` dosyasını indirin;
 "Source code" arşivlerini GitHub kendiliğinden ekler, kurulum için gerekmez.
 
-## Qrame 0.1.3 ve Qrame Cont 0.2.2 — Kurulum
+## Qrame 0.1.4 ve Qrame Cont 0.2.3 — Kurulum
 
 Qrame ve Qrame Cont, Premiere Pro için iki paneldir. Kurulum bir dakika sürer.
 
@@ -25,15 +25,15 @@ kurulum Windows'ta çalışmaz.
 
 ### 1. Diski açın
 
-`Qrame_0.1.3_Cont_0.2.2.dmg` dosyasını çift tıklayın. Finder'da **Qrame 0.1.3 + Cont 0.2.2** adlı bir disk
+`Qrame_0.1.4_Cont_0.2.3.dmg` dosyasını çift tıklayın. Finder'da **Qrame 0.1.4 + Cont 0.2.3** adlı bir disk
 açılır:
 
 | | |
 |---|---|
 | `Install.command` | Kurulum. Çalıştıracağınız dosya bu. |
 | `INSTALL.html` | Bu talimatlar. |
-| `Qrame_0.1.3.zxp` | Qrame paneli, imzalı. Elle açmanız gerekmez. |
-| `QrameCont_0.2.2.zxp` | Qrame Cont paneli, imzalı. Elle açmanız gerekmez. |
+| `Qrame_0.1.4.zxp` | Qrame paneli, imzalı. Elle açmanız gerekmez. |
+| `QrameCont_0.2.3.zxp` | Qrame Cont paneli, imzalı. Elle açmanız gerekmez. |
 | `Templates` | Panellerin hazırlandığı altyazı şablonları (`.mogrt`). |
 
 ### 2. Kurun
@@ -74,18 +74,35 @@ da **Window › Extensions › Qrame Cont**'u seçin.
 
 ### 4. Altyazı şablonları
 
-Şablonlar artık Premiere'in yerel şablon klasöründe. Bu yüzden **Essential
-Graphics** panelinde görünürler; Qrame Cont da bu şablonlardan yapılmış
-klipleri düzenlerken onları kendiliğinden bulur.
+Kurulum şablonları iki yere kopyalar:
 
-Qrame'de altyazı için panelin alt çubuğundaki **MOGRT** düğmesine basıp bir
-şablon seçin. Bu klasör dosya penceresinde gizlidir: **⌘⇧G**'ye basın ve
-`~/Library/Application Support/Adobe/Common/Motion Graphics Templates` yolunu
-yapıştırın.
+- **Premiere'in yerel şablon klasörü.** Şablonlar bu sayede **Essential
+  Graphics** panelinde görünür; Qrame Cont da bu şablonlardan yapılmış
+  klipleri düzenlerken onları kendiliğinden bulur.
+- **Belgeler › Qrame › Templates.** Qrame bu klasörü kendisi okur. Panelin alt
+  çubuğundaki **MOGRT** düğmesine bastığınızda şablonlar listede hazırdır ve
+  **Fokus** seçilidir. Bir şablon ilk kullanımda bir kez ölçülür. Bu ölçüm
+  timeline'a geçici bir klip koyup siler.
 
-Şablonlar **Barlow** yazı tipi ailesini kullanır. Premiere eksik yazı tipi
-uyarısı verirse Barlow'u Adobe Fonts'ta etkinleştirin (Creative Cloud'a dahil)
-ya da Google Fonts'tan kurun. İkisi de ücretsiz.
+Başka şablon eklemek için `.mogrt` dosyasını bu klasöre atın ya da MOGRT
+menüsünün altındaki **Şablon ekle…** satırını kullanın. Menüde şablonlar
+arasında tek tıkla geçebilirsiniz. Bir şablonu listeden kaldırmak dosyayı
+silmez.
+
+macOS, Belgeler klasörüne ilk erişimde Terminal'e ya da Premiere Pro'ya izin
+sorabilir. **İzin Ver**'i seçin; aksi hâlde şablonlar listeye gelmez.
+
+Şablonların kullandığı yazı tipleri:
+
+| Şablon | Yazı tipi |
+|---|---|
+| Fokus | Barlow Medium |
+| Spor, Spor Zeminsiz | Barlow SemiBold Italic |
+| FDP Subtitle | Carbona Variable Bold |
+| Neo Espas | Degular Bold |
+
+Premiere eksik yazı tipi uyarısı verirse o yazı tipini Adobe Fonts'ta
+etkinleştirin (Creative Cloud'a dahil). Barlow, Google Fonts'ta da ücretsizdir.
 
 ### 5. Otomatik kurgu için ek kurulum
 
