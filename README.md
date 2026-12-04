@@ -9,14 +9,14 @@ Premiere Pro için iki panel. Bu depoda kaynak kod yok, yalnızca imzalı kurulu
 
 ## İndir
 
-**[Qrame_0.1.4_Cont_0.2.3.dmg](https://github.com/menestopal/Qrame-releases/releases/download/qrame-0.1.4-cont-0.2.3/Qrame_0.1.4_Cont_0.2.3.dmg)** — Qrame 0.1.4 ve Qrame Cont 0.2.3, altyazı şablonlarıyla birlikte.
+**[Qrame_0.1.5_Cont_0.2.4.dmg](https://github.com/menestopal/Qrame-releases/releases/download/qrame-0.1.5-cont-0.2.4/Qrame_0.1.5_Cont_0.2.4.dmg)** — Qrame 0.1.5 ve Qrame Cont 0.2.4, altyazı şablonlarıyla birlikte.
 
 Her zaman en son sürüme giden bağlantı: https://github.com/menestopal/Qrame-releases/releases/latest
 
 Önceki sürümler: [Sürümler](https://github.com/menestopal/Qrame-releases/releases). Sürüm sayfasında yalnızca `.dmg` dosyasını indirin;
 "Source code" arşivlerini GitHub kendiliğinden ekler, kurulum için gerekmez.
 
-## Qrame 0.1.4 ve Qrame Cont 0.2.3 — Kurulum
+## Qrame 0.1.5 ve Qrame Cont 0.2.4 — Kurulum
 
 Qrame ve Qrame Cont, Premiere Pro için iki paneldir. Kurulum bir dakika sürer.
 
@@ -25,15 +25,15 @@ kurulum Windows'ta çalışmaz.
 
 ### 1. Diski açın
 
-`Qrame_0.1.4_Cont_0.2.3.dmg` dosyasını çift tıklayın. Finder'da **Qrame 0.1.4 + Cont 0.2.3** adlı bir disk
+`Qrame_0.1.5_Cont_0.2.4.dmg` dosyasını çift tıklayın. Finder'da **Qrame 0.1.5 + Cont 0.2.4** adlı bir disk
 açılır:
 
 | | |
 |---|---|
 | `Install.command` | Kurulum. Çalıştıracağınız dosya bu. |
 | `INSTALL.html` | Bu talimatlar. |
-| `Qrame_0.1.4.zxp` | Qrame paneli, imzalı. Elle açmanız gerekmez. |
-| `QrameCont_0.2.3.zxp` | Qrame Cont paneli, imzalı. Elle açmanız gerekmez. |
+| `Qrame_0.1.5.zxp` | Qrame paneli, imzalı. Elle açmanız gerekmez. |
+| `QrameCont_0.2.4.zxp` | Qrame Cont paneli, imzalı. Elle açmanız gerekmez. |
 | `Templates` | Panellerin hazırlandığı altyazı şablonları (`.mogrt`). |
 
 ### 2. Kurun
@@ -97,6 +97,7 @@ sorabilir. **İzin Ver**'i seçin; aksi hâlde şablonlar listeye gelmez.
 | Şablon | Yazı tipi |
 |---|---|
 | Fokus | Barlow Medium |
+| Kadraj | Barlow Bold Italic |
 | Spor, Spor Zeminsiz | Barlow SemiBold Italic |
 | FDP Subtitle | Carbona Variable Bold |
 | Neo Espas | Degular Bold |
