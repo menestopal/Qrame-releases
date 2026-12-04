@@ -9,14 +9,14 @@ Premiere Pro için iki panel. Bu depoda kaynak kod yok, yalnızca imzalı kurulu
 
 ## İndir
 
-**[Qrame_0.1.5_Cont_0.2.4.dmg](https://github.com/menestopal/Qrame-releases/releases/download/qrame-0.1.5-cont-0.2.4/Qrame_0.1.5_Cont_0.2.4.dmg)** — Qrame 0.1.5 ve Qrame Cont 0.2.4, altyazı şablonlarıyla birlikte.
+**[Qrame_0.1.6_Cont_0.2.4.dmg](https://github.com/menestopal/Qrame-releases/releases/download/qrame-0.1.6-cont-0.2.4/Qrame_0.1.6_Cont_0.2.4.dmg)** — Qrame 0.1.6 ve Qrame Cont 0.2.4, altyazı şablonlarıyla birlikte.
 
 Her zaman en son sürüme giden bağlantı: https://github.com/menestopal/Qrame-releases/releases/latest
 
 Önceki sürümler: [Sürümler](https://github.com/menestopal/Qrame-releases/releases). Sürüm sayfasında yalnızca `.dmg` dosyasını indirin;
 "Source code" arşivlerini GitHub kendiliğinden ekler, kurulum için gerekmez.
 
-## Qrame 0.1.5 ve Qrame Cont 0.2.4 — Kurulum
+## Qrame 0.1.6 ve Qrame Cont 0.2.4 — Kurulum
 
 Qrame ve Qrame Cont, Premiere Pro için iki paneldir. Kurulum bir dakika sürer.
 
@@ -25,14 +25,14 @@ kurulum Windows'ta çalışmaz.
 
 ### 1. Diski açın
 
-`Qrame_0.1.5_Cont_0.2.4.dmg` dosyasını çift tıklayın. Finder'da **Qrame 0.1.5 + Cont 0.2.4** adlı bir disk
+`Qrame_0.1.6_Cont_0.2.4.dmg` dosyasını çift tıklayın. Finder'da **Qrame 0.1.6 + Cont 0.2.4** adlı bir disk
 açılır:
 
 | | |
 |---|---|
 | `Install.command` | Kurulum. Çalıştıracağınız dosya bu. |
 | `INSTALL.html` | Bu talimatlar. |
-| `Qrame_0.1.5.zxp` | Qrame paneli, imzalı. Elle açmanız gerekmez. |
+| `Qrame_0.1.6.zxp` | Qrame paneli, imzalı. Elle açmanız gerekmez. |
 | `QrameCont_0.2.4.zxp` | Qrame Cont paneli, imzalı. Elle açmanız gerekmez. |
 | `Templates` | Panellerin hazırlandığı altyazı şablonları (`.mogrt`). |
 
@@ -61,8 +61,11 @@ Kurulum yalnızca şu klasörlere yazar, başka hiçbir yere dokunmaz:
 ```
 
 Paneller imzalı olduğu için herhangi bir geliştirici ayarını açmanız gerekmez.
-Panellerden birinin başka bir yerde kurulu bir kopyası varsa kurulum hiçbir
-şeyi değiştirmeden durur ve o kopyayı kaldıracak komutu yazar.
+Qrame daha önce kuruluysa (bu kurulumla, ZXP Installer ile ya da başka bir
+araçla) yenisi onun üzerine kurulur; ayrıca bir şey yapmanız gerekmez. Eski
+kopya başka bir klasördeyse silinmez, `~/Library/Application Support/Qrame/old-installs/`
+klasörüne taşınır. Eski kopya bütün kullanıcılar için kurulmuşsa (sistem
+klasöründe), taşımak için Mac şifreniz istenir; yazarken ekranda görünmez.
 
 Kurulum bitince diski çıkarabilirsiniz (Finder'da diskin yanındaki ⏏ işareti)
 ve `.dmg` dosyasını silebilirsiniz.
